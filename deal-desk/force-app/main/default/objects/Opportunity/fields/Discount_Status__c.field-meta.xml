@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discount_Status__c</fullName>
+    <description>Outcome of the latest Request Discount call. Read-only for users: only the deal desk rules write it.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>Approved, Pending VP Approval or Rejected, set by the deal desk rules.</inlineHelpText>
+    <label>Discount Status</label>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Picklist</type>
+    <valueSet>
+        <restricted>true</restricted>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value>
+                <fullName>Approved</fullName>
+                <default>false</default>
+                <label>Approved</label>
+            </value>
+            <value>
+                <fullName>Pending VP Approval</fullName>
+                <default>false</default>
+                <label>Pending VP Approval</label>
+            </value>
+            <value>
+                <fullName>Rejected</fullName>
+                <default>false</default>
+                <label>Rejected</label>
+            </value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

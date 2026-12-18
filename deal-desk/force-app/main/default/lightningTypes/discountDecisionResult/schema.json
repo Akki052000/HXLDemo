@@ -1,0 +1,12 @@
+{
+  "title": "Discount decision tool result",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "lightning:tags": ["mcp"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "actionName": { "title": "Action", "lightning:type": "lightning__textType" },
+    "isSuccess": { "title": "Success", "lightning:type": "lightning__booleanType" },
+    "outputValues": { "title": "Output", "lightning:type": "c__discountDecisionOutputValues" }
+  }
+}

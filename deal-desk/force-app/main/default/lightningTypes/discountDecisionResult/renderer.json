@@ -1,0 +1,32 @@
+{
+  "renderer": {
+    "componentOverrides": {
+      "$": {
+        "definition": "@widget/c/discountDecisionCard",
+        "attributes": {
+          "accountName": "{!$attrs.outputValues.decision.accountName}",
+          "opportunityName": "{!$attrs.outputValues.decision.opportunityName}",
+          "status": "{!$attrs.outputValues.decision.status}",
+          "statusVariant": "{!$attrs.outputValues.decision.statusVariant}",
+          "policyLabel": "{!$attrs.outputValues.decision.policyLabel}",
+          "requestedLabel": "{!$attrs.outputValues.decision.requestedLabel}",
+          "termLabel": "{!$attrs.outputValues.decision.termLabel}",
+          "listPriceLabel": "{!$attrs.outputValues.decision.listPriceLabel}",
+          "discountAmountLabel": "{!$attrs.outputValues.decision.discountAmountLabel}",
+          "netPriceLabel": "{!$attrs.outputValues.decision.netPriceLabel}",
+          "netPriceCaption": "{!$attrs.outputValues.decision.netPriceCaption}",
+          "contractValueLabel": "{!$attrs.outputValues.decision.contractValueLabel}",
+          "contractValueCaption": "{!$attrs.outputValues.decision.contractValueCaption}",
+          "discountVsCapLabel": "{!$attrs.outputValues.decision.discountVsCapLabel}",
+          "discountProgressValue": "{!$attrs.outputValues.decision.discountProgressValue}",
+          "discountCapPercent": "{!$attrs.outputValues.decision.discountCapPercent}",
+          "policyLimitLabel": "{!$attrs.outputValues.decision.policyLimitLabel}",
+          "ruleApplied": "{!$attrs.outputValues.decision.ruleApplied}",
+          "message": "{!$attrs.outputValues.decision.message}",
+          "recordUrl": "{!$attrs.outputValues.decision.recordUrl}",
+          "appliedLabel": "{!$attrs.outputValues.decision.appliedLabel}"
+        }
+      }
+    }
+  }
+}

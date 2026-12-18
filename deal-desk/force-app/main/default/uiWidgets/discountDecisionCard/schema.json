@@ -1,0 +1,96 @@
+{
+  "title": "Discount decision card inputs",
+  "description": "Inputs for the Discount Decision card, filled from the Request Discount tool.",
+  "type": "object",
+  "properties": {
+    "attributes": {
+      "lightning:type": "lightning__objectType",
+      "properties": {
+        "accountName": {
+          "title": "Account name",
+          "lightning:type": "lightning__textType"
+        },
+        "opportunityName": {
+          "title": "Opportunity name",
+          "lightning:type": "lightning__textType"
+        },
+        "status": {
+          "title": "Decision",
+          "lightning:type": "lightning__textType"
+        },
+        "statusVariant": {
+          "title": "Decision colour",
+          "lightning:type": "lightning__textType"
+        },
+        "policyLabel": {
+          "title": "Policy position",
+          "lightning:type": "lightning__textType"
+        },
+        "requestedLabel": {
+          "title": "Requested discount",
+          "lightning:type": "lightning__textType"
+        },
+        "termLabel": {
+          "title": "Contract term",
+          "lightning:type": "lightning__textType"
+        },
+        "listPriceLabel": {
+          "title": "List price",
+          "lightning:type": "lightning__textType"
+        },
+        "discountAmountLabel": {
+          "title": "Discount amount",
+          "lightning:type": "lightning__textType"
+        },
+        "netPriceLabel": {
+          "title": "Net price",
+          "lightning:type": "lightning__textType"
+        },
+        "netPriceCaption": {
+          "title": "Net price note",
+          "lightning:type": "lightning__textType"
+        },
+        "contractValueLabel": {
+          "title": "Contract value",
+          "lightning:type": "lightning__textType"
+        },
+        "contractValueCaption": {
+          "title": "Contract value note",
+          "lightning:type": "lightning__textType"
+        },
+        "discountVsCapLabel": {
+          "title": "Discount against maximum",
+          "lightning:type": "lightning__textType"
+        },
+        "discountProgressValue": {
+          "title": "Requested discount for the bar",
+          "lightning:type": "lightning__numberType"
+        },
+        "discountCapPercent": {
+          "title": "Maximum discount",
+          "lightning:type": "lightning__numberType"
+        },
+        "policyLimitLabel": {
+          "title": "Policy limit",
+          "lightning:type": "lightning__textType"
+        },
+        "ruleApplied": {
+          "title": "Deal desk rule",
+          "lightning:type": "lightning__multilineTextType"
+        },
+        "message": {
+          "title": "Message",
+          "lightning:type": "lightning__multilineTextType"
+        },
+        "recordUrl": {
+          "title": "Record URL",
+          "lightning:type": "lightning__urlType"
+        },
+        "appliedLabel": {
+          "title": "Applied discount",
+          "lightning:type": "lightning__textType"
+        }
+      }
+    }
+  }
+}

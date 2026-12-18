@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Salesforce CLI
+.sf/
+.sfdx/
+**/coverage/
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

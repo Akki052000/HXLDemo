@@ -1,0 +1,13 @@
+{
+  "title": "Discount decision output variables",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "lightning:tags": ["mcp"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "decision": {
+      "title": "Discount decision",
+      "lightning:type": "@apexClassType/c__DiscountDecision"
+    }
+  }
+}

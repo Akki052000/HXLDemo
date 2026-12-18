@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<McpServerDefinition xmlns="http://soap.sforce.com/2006/04/metadata">
+    <description>Deal Desk</description>
+    <masterLabel>Deal Desk</masterLabel>
+    <resources>
+        <description>Deal health card: score, rating, key facts, risk factors and next step</description>
+        <resourceName>dealHealthUi</resourceName>
+        <resourceTitle>Deal Health</resourceTitle>
+        <resourceUri>ui://widget/lightningType/c__dealHealthResult</resourceUri>
+    </resources>
+    <resources>
+        <description>Discount decision card: outcome, applied discount and the deal desk rule</description>
+        <resourceName>discountDecisionUi</resourceName>
+        <resourceTitle>Discount Decision</resourceTitle>
+        <resourceUri>ui://widget/lightningType/c__discountDecisionResult</resourceUri>
+    </resources>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-DealHealthAction</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>DealHealthAction</operation>
+        </apiDefinition>
+        <descriptionOverride>Read-only. Returns a deal scorecard for one Salesforce opportunity: a 0 to 100 health score from the deal desk rules, weighted value, pipeline share, buying committee, the top things to work on, recent calls, emails and meetings, and the next step. Use it when someone asks where a deal stands, whether it is on track or will close this quarter, what is putting it at risk, or is getting ready for a customer or pricing call. If you can, first read the deal's Slack channel (for example #deal-universal-containers for Universal Containers) and pass 3 to 5 short highlights in slackHighlights, one per line, each starting with who said it and when.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>true</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>true</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>DealHealthActionapex_DealHealthAction</toolName>
+        <toolTitle>Get Deal Health</toolTitle>
+        <uiResource>dealHealthUi</uiResource>
+    </tools>
+    <tools>
+        <apiDefinition>
+            <apiIdentifier>aa:apex-DiscountRequestAction</apiIdentifier>
+            <apiSource>API_CATALOG</apiSource>
+            <operation>DiscountRequestAction</operation>
+        </apiDefinition>
+        <descriptionOverride>Requests a discount on a Salesforce opportunity and applies the deal desk rules: up to 5% is approved on any term, up to 10% is approved with a 3-year or longer term, up to 30% needs VP approval (an approval task is created), and more than 30% is rejected. This is the only way to change a discount. Report the returned message to the user exactly; never claim a discount was approved unless the status is Approved.</descriptionOverride>
+        <destructive>false</destructive>
+        <idempotent>false</idempotent>
+        <openWorld>false</openWorld>
+        <readOnly>false</readOnly>
+        <returnDirect>false</returnDirect>
+        <toolName>DiscountRequestActionapex_DiscountRequestAction</toolName>
+        <toolTitle>Request Discount</toolTitle>
+        <uiResource>discountDecisionUi</uiResource>
+    </tools>
+</McpServerDefinition>

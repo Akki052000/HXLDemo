@@ -1,0 +1,13 @@
+{
+  "title": "Deal health output variables",
+  "type": "object",
+  "lightning:type": "lightning__objectType",
+  "lightning:tags": ["mcp"],
+  "unevaluatedProperties": false,
+  "properties": {
+    "summary": {
+      "title": "Deal health summary",
+      "lightning:type": "@apexClassType/c__DealHealthSummary"
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "renderer": {
+    "componentOverrides": {
+      "$": {
+        "definition": "@widget/c/dealHealthCard",
+        "attributes": {
+          "accountName": "{!$attrs.outputValues.summary.accountName}",
+          "opportunityName": "{!$attrs.outputValues.summary.opportunityName}",
+          "stageAndCloseLabel": "{!$attrs.outputValues.summary.stageAndCloseLabel}",
+          "healthRating": "{!$attrs.outputValues.summary.healthRating}",
+          "ratingVariant": "{!$attrs.outputValues.summary.ratingVariant}",
+          "healthScore": "{!$attrs.outputValues.summary.healthScore}",
+          "amountLabel": "{!$attrs.outputValues.summary.amountLabel}",
+          "probabilityLabel": "{!$attrs.outputValues.summary.probabilityLabel}",
+          "weightedAmountLabel": "{!$attrs.outputValues.summary.weightedAmountLabel}",
+          "daysToCloseLabel": "{!$attrs.outputValues.summary.daysToCloseLabel}",
+          "closeDateLabel": "{!$attrs.outputValues.summary.closeDateLabel}",
+          "pipelineShareLabel": "{!$attrs.outputValues.summary.pipelineShareLabel}",
+          "pipelineRankLabel": "{!$attrs.outputValues.summary.pipelineRankLabel}",
+          "accountWonLabel": "{!$attrs.outputValues.summary.accountWonLabel}",
+          "accountHistoryLabel": "{!$attrs.outputValues.summary.accountHistoryLabel}",
+          "committeeCoveragePercent": "{!$attrs.outputValues.summary.committeeCoveragePercent}",
+          "committeeLabel": "{!$attrs.outputValues.summary.committeeLabel}",
+          "committeeMarkdown": "{!$attrs.outputValues.summary.committeeMarkdown}",
+          "competitorLabel": "{!$attrs.outputValues.summary.competitorLabel}",
+          "discountLabel": "{!$attrs.outputValues.summary.discountLabel}",
+          "activitySummary": "{!$attrs.outputValues.summary.activitySummary}",
+          "activityMarkdown": "{!$attrs.outputValues.summary.activityMarkdown}",
+          "riskMarkdown": "{!$attrs.outputValues.summary.riskMarkdown}",
+          "recommendedNextStep": "{!$attrs.outputValues.summary.recommendedNextStep}",
+          "recordUrl": "{!$attrs.outputValues.summary.recordUrl}",
+          "stage": "{!$attrs.outputValues.summary.stage}",
+          "daysToClose": "{!$attrs.outputValues.summary.daysToClose}",
+          "hasRisks": "{!$attrs.outputValues.summary.hasRisks}",
+          "healthScoreLabel": "{!$attrs.outputValues.summary.healthScoreLabel}",
+          "potentialLabel": "{!$attrs.outputValues.summary.potentialLabel}",
+          "suggestion1Label": "{!$attrs.outputValues.summary.suggestion1Label}",
+          "suggestion1Variant": "{!$attrs.outputValues.summary.suggestion1Variant}",
+          "suggestion1Text": "{!$attrs.outputValues.summary.suggestion1Text}",
+          "suggestion2Label": "{!$attrs.outputValues.summary.suggestion2Label}",
+          "suggestion2Variant": "{!$attrs.outputValues.summary.suggestion2Variant}",
+          "suggestion2Text": "{!$attrs.outputValues.summary.suggestion2Text}",
+          "suggestion3Label": "{!$attrs.outputValues.summary.suggestion3Label}",
+          "suggestion3Variant": "{!$attrs.outputValues.summary.suggestion3Variant}",
+          "suggestion3Text": "{!$attrs.outputValues.summary.suggestion3Text}",
+          "timelineSummary": "{!$attrs.outputValues.summary.timelineSummary}",
+          "timelineMarkdown": "{!$attrs.outputValues.summary.timelineMarkdown}",
+          "slackSourceLabel": "{!$attrs.outputValues.summary.slackSourceLabel}",
+          "slackMarkdown": "{!$attrs.outputValues.summary.slackMarkdown}",
+          "primaryActionLabel": "{!$attrs.outputValues.summary.primaryActionLabel}",
+          "primaryActionMessage": "{!$attrs.outputValues.summary.primaryActionMessage}"
+        }
+      }
+    }
+  }
+}

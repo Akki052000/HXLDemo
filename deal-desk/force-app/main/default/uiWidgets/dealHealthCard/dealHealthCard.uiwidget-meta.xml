@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<UiWidgetBundle xmlns="http://soap.sforce.com/2006/04/metadata">
+    <masterLabel>Deal Health Card</masterLabel>
+    <description>Deal health score, key facts, risk factors and next step for one opportunity.</description>
+    <widgetType>JSON</widgetType>
+</UiWidgetBundle>

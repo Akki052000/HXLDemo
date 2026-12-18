@@ -1,0 +1,163 @@
+{
+  "type": "lightning__agentforceWidget",
+  "contentBody": {
+    "widgetBody": {
+      "definition": "tile/widget",
+      "children": [
+        {
+          "definition": "tile/container",
+          "children": [
+            {
+              "definition": "tile/column",
+              "attributes": { "align": "stretch", "gap": "md" },
+              "children": [
+                {
+                  "definition": "tile/row",
+                  "attributes": { "gap": "md", "justify": "between", "align": "start" },
+                  "children": [
+                    {
+                      "definition": "tile/column",
+                      "attributes": { "align": "start", "gap": "xs" },
+                      "children": [
+                        { "definition": "tile/text", "attributes": { "text": "Deal desk decision · {!$attrs.accountName}", "variant": "caption", "color": "muted" } },
+                        { "definition": "tile/text", "attributes": { "text": "{!$attrs.opportunityName}", "variant": "h3" } },
+                        { "definition": "tile/text", "attributes": { "text": "{!$attrs.requestedLabel} requested on a {!$attrs.termLabel} contract", "variant": "caption" } }
+                      ]
+                    },
+                    {
+                      "definition": "tile/column",
+                      "attributes": { "align": "end", "gap": "xs" },
+                      "children": [
+                        { "definition": "tile/badge", "attributes": { "label": "{!$attrs.status}", "variant": "{!$attrs.statusVariant}" } },
+                        { "definition": "tile/text", "attributes": { "text": "{!$attrs.policyLabel}", "variant": "caption", "color": "muted" } }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "definition": "tile/row",
+                  "attributes": { "gap": "sm", "align": "stretch" },
+                  "children": [
+                    {
+                      "definition": "tile/container",
+                      "children": [
+                        {
+                          "definition": "tile/column",
+                          "attributes": { "align": "start", "gap": "xs" },
+                          "children": [
+                            { "definition": "tile/text", "attributes": { "text": "List price", "variant": "caption", "color": "muted" } },
+                            { "definition": "tile/text", "attributes": { "text": "{!$attrs.listPriceLabel}", "variant": "h3" } },
+                            { "definition": "tile/text", "attributes": { "text": "per year", "variant": "caption" } }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "definition": "tile/container",
+                      "children": [
+                        {
+                          "definition": "tile/column",
+                          "attributes": { "align": "start", "gap": "xs" },
+                          "children": [
+                            { "definition": "tile/text", "attributes": { "text": "Discount", "variant": "caption", "color": "muted" } },
+                            { "definition": "tile/text", "attributes": { "text": "{!$attrs.requestedLabel}", "variant": "h3" } },
+                            { "definition": "tile/text", "attributes": { "text": "{!$attrs.discountAmountLabel}", "variant": "caption" } }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "definition": "tile/container",
+                      "attributes": { "variant": "emphasis" },
+                      "children": [
+                        {
+                          "definition": "tile/column",
+                          "attributes": { "align": "start", "gap": "xs" },
+                          "children": [
+                            { "definition": "tile/text", "attributes": { "text": "Net price", "variant": "caption", "color": "muted" } },
+                            { "definition": "tile/text", "attributes": { "text": "{!$attrs.netPriceLabel}", "variant": "h3" } },
+                            { "definition": "tile/text", "attributes": { "text": "{!$attrs.netPriceCaption}", "variant": "caption" } }
+                          ]
+                        }
+                      ]
+                    },
+                    {
+                      "definition": "tile/container",
+                      "children": [
+                        {
+                          "definition": "tile/column",
+                          "attributes": { "align": "start", "gap": "xs" },
+                          "children": [
+                            { "definition": "tile/text", "attributes": { "text": "Contract value", "variant": "caption", "color": "muted" } },
+                            { "definition": "tile/text", "attributes": { "text": "{!$attrs.contractValueLabel}", "variant": "h3" } },
+                            { "definition": "tile/text", "attributes": { "text": "{!$attrs.contractValueCaption}", "variant": "caption" } }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "definition": "tile/progress",
+                  "attributes": {
+                    "label": "{!$attrs.discountVsCapLabel}",
+                    "value": "{!$attrs.discountProgressValue}",
+                    "max": "{!$attrs.discountCapPercent}",
+                    "color": "{!$attrs.statusVariant}",
+                    "size": "sm",
+                    "shape": "linear"
+                  }
+                },
+                {
+                  "definition": "tile/callout",
+                  "attributes": {
+                    "title": "Policy: {!$attrs.policyLimitLabel}",
+                    "description": "{!$attrs.ruleApplied}",
+                    "variant": "info"
+                  }
+                },
+                {
+                  "definition": "tile/text",
+                  "attributes": { "text": "{!$attrs.message}" }
+                },
+                {
+                  "definition": "tile/row",
+                  "attributes": { "gap": "sm", "align": "center" },
+                  "children": [
+                    {
+                      "definition": "tile/button",
+                      "attributes": {
+                        "label": "Check deal health",
+                        "variant": "secondary",
+                        "actions": {
+                          "click": [
+                            {
+                              "definition": "action/sendMessage",
+                              "attributes": { "content": "How healthy is the {!$attrs.opportunityName} deal now?" }
+                            }
+                          ]
+                        }
+                      }
+                    },
+                    {
+                      "definition": "tile/button",
+                      "attributes": {
+                        "label": "Open in Salesforce",
+                        "variant": "secondary",
+                        "actions": {
+                          "click": [
+                            { "definition": "action/openLink", "attributes": { "url": "{!$attrs.recordUrl}" } }
+                          ]
+                        }
+                      }
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Competitor__c</fullName>
+    <description>Main competitor in this deal. Lowers the score in the Get Deal Health tool.</description>
+    <externalId>false</externalId>
+    <inlineHelpText>The main competitor the customer is also evaluating.</inlineHelpText>
+    <label>Competitor</label>
+    <length>80</length>
+    <required>false</required>
+    <trackTrending>false</trackTrending>
+    <type>Text</type>
+    <unique>false</unique>
+</CustomField>

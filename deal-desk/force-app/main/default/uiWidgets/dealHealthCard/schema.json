@@ -1,0 +1,192 @@
+{
+  "title": "Deal scorecard inputs",
+  "description": "Inputs for the Deal Scorecard card, filled from the Get Deal Health tool.",
+  "type": "object",
+  "properties": {
+    "attributes": {
+      "lightning:type": "lightning__objectType",
+      "properties": {
+        "accountName": {
+          "title": "Account name",
+          "lightning:type": "lightning__textType"
+        },
+        "opportunityName": {
+          "title": "Opportunity name",
+          "lightning:type": "lightning__textType"
+        },
+        "stageAndCloseLabel": {
+          "title": "Stage and close date",
+          "lightning:type": "lightning__textType"
+        },
+        "healthRating": {
+          "title": "Health rating",
+          "lightning:type": "lightning__textType"
+        },
+        "ratingVariant": {
+          "title": "Rating colour",
+          "lightning:type": "lightning__textType"
+        },
+        "healthScore": {
+          "title": "Health score",
+          "lightning:type": "lightning__numberType"
+        },
+        "amountLabel": {
+          "title": "Amount",
+          "lightning:type": "lightning__textType"
+        },
+        "probabilityLabel": {
+          "title": "Win probability",
+          "lightning:type": "lightning__textType"
+        },
+        "weightedAmountLabel": {
+          "title": "Weighted value",
+          "lightning:type": "lightning__textType"
+        },
+        "daysToCloseLabel": {
+          "title": "Closes in",
+          "lightning:type": "lightning__textType"
+        },
+        "closeDateLabel": {
+          "title": "Close date",
+          "lightning:type": "lightning__textType"
+        },
+        "pipelineShareLabel": {
+          "title": "Share of pipeline",
+          "lightning:type": "lightning__textType"
+        },
+        "pipelineRankLabel": {
+          "title": "Pipeline rank",
+          "lightning:type": "lightning__textType"
+        },
+        "accountWonLabel": {
+          "title": "Won with this account",
+          "lightning:type": "lightning__textType"
+        },
+        "accountHistoryLabel": {
+          "title": "Account history",
+          "lightning:type": "lightning__textType"
+        },
+        "committeeCoveragePercent": {
+          "title": "Buying committee coverage",
+          "lightning:type": "lightning__numberType"
+        },
+        "committeeLabel": {
+          "title": "Buying committee",
+          "lightning:type": "lightning__textType"
+        },
+        "committeeMarkdown": {
+          "title": "Buying committee table",
+          "lightning:type": "lightning__markdownTextType"
+        },
+        "competitorLabel": {
+          "title": "Competitor",
+          "lightning:type": "lightning__textType"
+        },
+        "discountLabel": {
+          "title": "Discount",
+          "lightning:type": "lightning__textType"
+        },
+        "activitySummary": {
+          "title": "Activity",
+          "lightning:type": "lightning__textType"
+        },
+        "activityMarkdown": {
+          "title": "Open tasks table",
+          "lightning:type": "lightning__markdownTextType"
+        },
+        "riskMarkdown": {
+          "title": "Risk factors",
+          "lightning:type": "lightning__markdownTextType"
+        },
+        "recommendedNextStep": {
+          "title": "Recommended next step",
+          "lightning:type": "lightning__multilineTextType"
+        },
+        "recordUrl": {
+          "title": "Record URL",
+          "lightning:type": "lightning__urlType"
+        },
+        "stage": {
+          "title": "Stage",
+          "lightning:type": "lightning__textType"
+        },
+        "daysToClose": {
+          "title": "Days to close",
+          "lightning:type": "lightning__integerType"
+        },
+        "hasRisks": {
+          "title": "Has risks",
+          "lightning:type": "lightning__booleanType"
+        },
+        "healthScoreLabel": {
+          "title": "Health score label",
+          "lightning:type": "lightning__textType"
+        },
+        "potentialLabel": {
+          "title": "Potential score",
+          "lightning:type": "lightning__textType"
+        },
+        "suggestion1Label": {
+          "title": "Suggestion 1 priority",
+          "lightning:type": "lightning__textType"
+        },
+        "suggestion1Variant": {
+          "title": "Suggestion 1 colour",
+          "lightning:type": "lightning__textType"
+        },
+        "suggestion1Text": {
+          "title": "Suggestion 1",
+          "lightning:type": "lightning__multilineTextType"
+        },
+        "suggestion2Label": {
+          "title": "Suggestion 2 priority",
+          "lightning:type": "lightning__textType"
+        },
+        "suggestion2Variant": {
+          "title": "Suggestion 2 colour",
+          "lightning:type": "lightning__textType"
+        },
+        "suggestion2Text": {
+          "title": "Suggestion 2",
+          "lightning:type": "lightning__multilineTextType"
+        },
+        "suggestion3Label": {
+          "title": "Suggestion 3 priority",
+          "lightning:type": "lightning__textType"
+        },
+        "suggestion3Variant": {
+          "title": "Suggestion 3 colour",
+          "lightning:type": "lightning__textType"
+        },
+        "suggestion3Text": {
+          "title": "Suggestion 3",
+          "lightning:type": "lightning__multilineTextType"
+        },
+        "timelineSummary": {
+          "title": "Recent activity summary",
+          "lightning:type": "lightning__textType"
+        },
+        "timelineMarkdown": {
+          "title": "Recent activity table",
+          "lightning:type": "lightning__markdownTextType"
+        },
+        "slackSourceLabel": {
+          "title": "Slack source",
+          "lightning:type": "lightning__textType"
+        },
+        "slackMarkdown": {
+          "title": "Slack highlights",
+          "lightning:type": "lightning__markdownTextType"
+        },
+        "primaryActionLabel": {
+          "title": "Main action",
+          "lightning:type": "lightning__textType"
+        },
+        "primaryActionMessage": {
+          "title": "Main action message",
+          "lightning:type": "lightning__multilineTextType"
+        }
+      }
+    }
+  }
+}
